@@ -1,0 +1,223 @@
+//------------------
+//  CICLO USUÁRIO
+//------------------
+
+POST http://localhost:3001/users/login
+Content-Type: application/json
+
+{
+    "email": "terapeuta@gmail.com",
+    "senha": "Senha123!"
+}
+
+###
+
+POST http://localhost:3001/users
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg4NGM1MTMzLWI3YjYtNGI5Yy1hYjMxLTk1YzNlMmYzMTgyMCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicGVybUFkbWluIjp0cnVlLCJpYXQiOjE3Njg1MDgxNTIsImV4cCI6MTc2OTExMjk1Mn0.TvFQucHupU3Gvy9Xmozrq-zgD7VuZDJqFZJEZVmwh28
+
+{
+    "nome": "Terapeuta Souza",
+    "email": "terapeuta@gmail.com",
+    "matricula": "0000001",
+    "senha": "Senha123!",
+    "telefone": "1234444452"
+}
+
+###
+
+GET http://localhost:3001/users/profile
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg4NGM1MTMzLWI3YjYtNGI5Yy1hYjMxLTk1YzNlMmYzMTgyMCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicGVybUFkbWluIjp0cnVlLCJpYXQiOjE3Njg1MDgxNTIsImV4cCI6MTc2OTExMjk1Mn0.TvFQucHupU3Gvy9Xmozrq-zgD7VuZDJqFZJEZVmwh28
+
+###
+
+GET http://localhost:3001/users?page=1&orderBy=created_at&direction=DESC
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg4NGM1MTMzLWI3YjYtNGI5Yy1hYjMxLTk1YzNlMmYzMTgyMCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicGVybUFkbWluIjp0cnVlLCJpYXQiOjE3Njg1MDgxNTIsImV4cCI6MTc2OTExMjk1Mn0.TvFQucHupU3Gvy9Xmozrq-zgD7VuZDJqFZJEZVmwh28
+
+###
+
+GET http://localhost:3001/users/884c5133-b7b6-4b9c-ab31-95c3e2f31820
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg4NGM1MTMzLWI3YjYtNGI5Yy1hYjMxLTk1YzNlMmYzMTgyMCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicGVybUFkbWluIjp0cnVlLCJpYXQiOjE3Njg1MDgxNTIsImV4cCI6MTc2OTExMjk1Mn0.TvFQucHupU3Gvy9Xmozrq-zgD7VuZDJqFZJEZVmwh28
+
+###
+
+PUT http://localhost:3001/users/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg4NGM1MTMzLWI3YjYtNGI5Yy1hYjMxLTk1YzNlMmYzMTgyMCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicGVybUFkbWluIjp0cnVlLCJpYXQiOjE3Njg1MDgxNTIsImV4cCI6MTc2OTExMjk1Mn0.TvFQucHupU3Gvy9Xmozrq-zgD7VuZDJqFZJEZVmwh28
+
+###
+
+PUT http://localhost:3001/users/profile
+Content-Type: application/json
+Authorization: Bearer 
+
+###
+
+//---------------------
+//  CICLO Notificação
+//---------------------
+
+GET http://localhost:3001/notifications
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg4NGM1MTMzLWI3YjYtNGI5Yy1hYjMxLTk1YzNlMmYzMTgyMCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicGVybUFkbWluIjp0cnVlLCJpYXQiOjE3Njg1MDgxNTIsImV4cCI6MTc2OTExMjk1Mn0.TvFQucHupU3Gvy9Xmozrq-zgD7VuZDJqFZJEZVmwh28
+
+###
+
+PATCH http://localhost:3001/notifications/read
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg4NGM1MTMzLWI3YjYtNGI5Yy1hYjMxLTk1YzNlMmYzMTgyMCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicGVybUFkbWluIjp0cnVlLCJpYXQiOjE3Njg1MDgxNTIsImV4cCI6MTc2OTExMjk1Mn0.TvFQucHupU3Gvy9Xmozrq-zgD7VuZDJqFZJEZVmwh28
+
+{
+    "ids": [5, 7]
+}
+
+
+###
+
+POST http://localhost:3001/notifications/delete
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg4NGM1MTMzLWI3YjYtNGI5Yy1hYjMxLTk1YzNlMmYzMTgyMCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicGVybUFkbWluIjp0cnVlLCJpYXQiOjE3Njg1MDgxNTIsImV4cCI6MTc2OTExMjk1Mn0.TvFQucHupU3Gvy9Xmozrq-zgD7VuZDJqFZJEZVmwh28
+
+{
+    "ids": [5, 7]
+}
+
+###
+
+//-------------------------
+//  CICLO DISPONOBILIDADE
+//-------------------------
+
+PUT http://localhost:3001/availability
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjFlMGQyZWIxLWU0NWQtNGRkNi1iNzc2LWI1M2ExZmJjYzA2ZSIsImVtYWlsIjoidGVyYXBldXRhQGdtYWlsLmNvbSIsInBlcm1BZG1pbiI6ZmFsc2UsImlhdCI6MTc2ODUxNTE4OSwiZXhwIjoxNzY5MTE5OTg5fQ.9rka2HcbSc0dfJvAQJjWhxP4PGF8KNEuSkckoDLDZJM
+
+[
+    {"diaSemana": 1, "horaInicio": 8, "horaFim": 18},
+    {"diaSemana": 2, "horaInicio": 8, "horaFim": 10}
+]
+
+###
+
+GET http://localhost:3001/availability
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjFlMGQyZWIxLWU0NWQtNGRkNi1iNzc2LWI1M2ExZmJjYzA2ZSIsImVtYWlsIjoidGVyYXBldXRhQGdtYWlsLmNvbSIsInBlcm1BZG1pbiI6ZmFsc2UsImlhdCI6MTc2ODUxNTE4OSwiZXhwIjoxNzY5MTE5OTg5fQ.9rka2HcbSc0dfJvAQJjWhxP4PGF8KNEuSkckoDLDZJM
+
+###
+
+GET http://localhost:3001/users/available?diaSemana=1&horaInicio=8&horaFim=18
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg4NGM1MTMzLWI3YjYtNGI5Yy1hYjMxLTk1YzNlMmYzMTgyMCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicGVybUFkbWluIjp0cnVlLCJpYXQiOjE3Njg1MDgxNTIsImV4cCI6MTc2OTExMjk1Mn0.TvFQucHupU3Gvy9Xmozrq-zgD7VuZDJqFZJEZVmwh28
+
+###
+
+//-------------------------
+//  CICLO PACIENTE
+//-------------------------
+
+POST http://localhost:3001/patients
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg4NGM1MTMzLWI3YjYtNGI5Yy1hYjMxLTk1YzNlMmYzMTgyMCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicGVybUFkbWluIjp0cnVlLCJpYXQiOjE3Njg1MDgxNTIsImV4cCI6MTc2OTExMjk1Mn0.TvFQucHupU3Gvy9Xmozrq-zgD7VuZDJqFZJEZVmwh28
+
+{
+    "nome": "Teste da Silva",
+    "dataNascimento": "1999-01-18",
+    "cpf": "089.010.453-03",
+    "telefone": "123423452",
+    "terapeutaId": "1e0d2eb1-e45d-4dd6-b776-b53a1fbcc06e"
+}
+
+###
+
+GET http://localhost:3001/patients
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg4NGM1MTMzLWI3YjYtNGI5Yy1hYjMxLTk1YzNlMmYzMTgyMCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicGVybUFkbWluIjp0cnVlLCJpYXQiOjE3Njg1MDgxNTIsImV4cCI6MTc2OTExMjk1Mn0.TvFQucHupU3Gvy9Xmozrq-zgD7VuZDJqFZJEZVmwh28
+
+###
+GET http://localhost:3001/patients/d3eebc99-9c0b-4ef8-bb6d-6bb9bd380d44
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg4NGM1MTMzLWI3YjYtNGI5Yy1hYjMxLTk1YzNlMmYzMTgyMCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicGVybUFkbWluIjp0cnVlLCJpYXQiOjE3Njg1MDgxNTIsImV4cCI6MTc2OTExMjk1Mn0.TvFQucHupU3Gvy9Xmozrq-zgD7VuZDJqFZJEZVmwh28
+
+###
+
+###
+PUT http://localhost:3001/patients/d3eebc99-9c0b-4ef8-bb6d-6bb9bd380d44
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg4NGM1MTMzLWI3YjYtNGI5Yy1hYjMxLTk1YzNlMmYzMTgyMCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicGVybUFkbWluIjp0cnVlLCJpYXQiOjE3Njg1MDgxNTIsImV4cCI6MTc2OTExMjk1Mn0.TvFQucHupU3Gvy9Xmozrq-zgD7VuZDJqFZJEZVmwh28
+
+{
+    "nome": "Andreia Silva",
+    "dataNascimento": "1999-01-18",
+    "cpf": "089.010.453-02",
+    "telefone": "123423452",
+    "status": "alta",
+    "terapeutaId": "c2eebc99-9c0b-4ef8-bb6d-6bb9bd380c33"
+}
+
+###
+POST http://localhost:3001/patients/delete/d3eebc99-9c0b-4ef8-bb6d-6bb9bd380d44
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg4NGM1MTMzLWI3YjYtNGI5Yy1hYjMxLTk1YzNlMmYzMTgyMCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicGVybUFkbWluIjp0cnVlLCJpYXQiOjE3Njg1MDgxNTIsImV4cCI6MTc2OTExMjk1Mn0.TvFQucHupU3Gvy9Xmozrq-zgD7VuZDJqFZJEZVmwh28
+
+###
+
+//----------------
+//  CICLO SESSÃO
+//----------------
+
+POST http://localhost:3001/sessions
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg4NGM1MTMzLWI3YjYtNGI5Yy1hYjMxLTk1YzNlMmYzMTgyMCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicGVybUFkbWluIjp0cnVlLCJpYXQiOjE3Njg1MDgxNTIsImV4cCI6MTc2OTExMjk1Mn0.TvFQucHupU3Gvy9Xmozrq-zgD7VuZDJqFZJEZVmwh28
+
+{
+    "pacienteId": "",
+    "dia": "16-01-2026",
+    "hora": 15,
+    "sala": 3
+}
+
+###
+
+GET http://localhost:3001/sessions?start=2026-02-01&end=2026-02-31
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg4NGM1MTMzLWI3YjYtNGI5Yy1hYjMxLTk1YzNlMmYzMTgyMCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicGVybUFkbWluIjp0cnVlLCJpYXQiOjE3Njg1MDgxNTIsImV4cCI6MTc2OTExMjk1Mn0.TvFQucHupU3Gvy9Xmozrq-zgD7VuZDJqFZJEZVmwh28
+
+###
+
+GET http://localhost:3001/sessions/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg4NGM1MTMzLWI3YjYtNGI5Yy1hYjMxLTk1YzNlMmYzMTgyMCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicGVybUFkbWluIjp0cnVlLCJpYXQiOjE3Njg1MDgxNTIsImV4cCI6MTc2OTExMjk1Mn0.TvFQucHupU3Gvy9Xmozrq-zgD7VuZDJqFZJEZVmwh28
+
+###
+
+PUT http://localhost:3001/sessions
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg4NGM1MTMzLWI3YjYtNGI5Yy1hYjMxLTk1YzNlMmYzMTgyMCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicGVybUFkbWluIjp0cnVlLCJpYXQiOjE3Njg1MDgxNTIsImV4cCI6MTc2OTExMjk1Mn0.TvFQucHupU3Gvy9Xmozrq-zgD7VuZDJqFZJEZVmwh28
+
+{
+    "dia": "16-01-2026",
+    "hora": 15,
+    "sala": 3
+}
+
+###
+
+PUT http://localhost:3001/sessions/ /reschedule
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg4NGM1MTMzLWI3YjYtNGI5Yy1hYjMxLTk1YzNlMmYzMTgyMCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicGVybUFkbWluIjp0cnVlLCJpYXQiOjE3Njg1MDgxNTIsImV4cCI6MTc2OTExMjk1Mn0.TvFQucHupU3Gvy9Xmozrq-zgD7VuZDJqFZJEZVmwh28
+
+{
+    "dia": "16-01-2026",
+    "hora": 15,
+    "sala": 3,
+    "statusCancelamento": "falta"
+}
+
+###
+
+DELETE http://localhost:3001/sessions/2
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijg4NGM1MTMzLWI3YjYtNGI5Yy1hYjMxLTk1YzNlMmYzMTgyMCIsImVtYWlsIjoiYWRtaW5AZ21haWwuY29tIiwicGVybUFkbWluIjp0cnVlLCJpYXQiOjE3Njg1MDgxNTIsImV4cCI6MTc2OTExMjk1Mn0.TvFQucHupU3Gvy9Xmozrq-zgD7VuZDJqFZJEZVmwh28
